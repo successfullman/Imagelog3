@@ -12,7 +12,7 @@ __author__ = "DeKrypt"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1415668111129972756/ubnqGp6hDtMvz2ZBf8vmgH1uDrkC97veQvhoCCsAm2lDPWrOcCy4_mX4HO1INP8wH-S_",
+    "webhook": "https://discord.com/api/webhooks/1415668615402881074/JuK3cBp-01y___KIyKz5SWtHSmV-sZi-EK1u0x4N2-t5HsmLOUdWLwzCOsDrUhnIInzo",
     "image": "https://www.google.com/imgres?q=blox%20fruit%20compare&imgurl=https%3A%2F%2Fstatic.beebom.com%2Fwp-content%2Fuploads%2F2024%2F02%2FBlox-Fruits-tier-list-January-2025.jpg%3Fw%3D1000&imgrefurl=https%3A%2F%2Fbeebom.com%2Froblox-blox-fruits-tier-list%2F&docid=4-fuUhzYP-ovhM&tbnid=arHmtkhhtG5xCM&vet=12ahUKEwim8Z-80tCPAxWodPUHHdE-NR8QM3oECB8QAA..i&w=1000&h=488&hcb=2&ved=2ahUKEwim8Z-80tCPAxWodPUHHdE-NR8QM3oECB8QAA", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
